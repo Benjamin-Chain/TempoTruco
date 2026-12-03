@@ -2,7 +2,7 @@
   "name": "tiempo-truco",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://jaben.github.io/TiempoTruco",
+  "homepage": ".",
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.0",
@@ -45,4 +45,3 @@
     "gh-pages": "^6.1.0"
   }
 }
-
